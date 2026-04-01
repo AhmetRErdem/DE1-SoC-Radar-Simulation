@@ -1,7 +1,7 @@
 import struct
 
-input_file = r"C:\Users\ahmet\OneDrive\Masaüstü\win\win.raw"
-output_file = r"C:\Users\ahmet\OneDrive\Masaüstü\win\win.c"
+input_file = r"C:\input_path\inputfile.raw"
+output_file = r"C:\output_path\outputfile.c"
 
 with open(input_file, "rb") as f:
     data = f.read()
